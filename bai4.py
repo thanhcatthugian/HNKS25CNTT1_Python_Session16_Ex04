@@ -39,7 +39,7 @@ def add_patient(records):
             print("Năm sinh không hợp lệ, vui lòng nhập lại!")
         else:
             born = int(new_born)
-            if born  <= 1800 or born > 2026:
+            if born  <= 1900 or born > 2026:
                 print("Năm sinh không hợp lệ, vui lòng nhập lại!")
             else:
                 break
